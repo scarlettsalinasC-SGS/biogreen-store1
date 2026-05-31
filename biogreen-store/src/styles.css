@@ -1,0 +1,51 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f6f5;
+}
+
+.header{
+  background:#2e7d32;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+.search{
+  width:90%;
+  margin:10px auto;
+  display:block;
+  padding:10px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.cart{
+  position:fixed;
+  right:10px;
+  top:100px;
+  width:220px;
+  background:white;
+  padding:10px;
+  border-radius:10px;
+}
+
+.buy{
+  width:100%;
+  background:#25D366;
+  color:white;
+  border:none;
+  padding:10px;
+}
